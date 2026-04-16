@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+
+  /* CocoDog Academy — Primary: deep purple #59108a */
+  --color-primary-50: #f7f2fa;
+  --color-primary-100: #efe4f5;
+  --color-primary-200: #dfc9eb;
+  --color-primary-300: #c9a5dc;
+  --color-primary-400: #b07ac8;
+  --color-primary-500: #9450b2;
+  --color-primary-600: #59108a;
+  --color-primary-700: #4c0e76;
+  --color-primary-800: #400c63;
+  --color-primary-900: #350a52;
+  --color-primary-950: #1f0531;
+
+  /* CocoDog Academy — Accent: golden yellow #ffc600 */
+  --color-accent-50: #fffbeb;
+  --color-accent-100: #fff3c4;
+  --color-accent-200: #ffe680;
+  --color-accent-300: #ffd633;
+  --color-accent-400: #ffcc00;
+  --color-accent-500: #ffc600;
+  --color-accent-600: #e6b000;
+  --color-accent-700: #cc9a00;
+  --color-accent-800: #997300;
+  --color-accent-900: #664d00;
+  --color-accent-950: #332600;
+
+  /* CocoDog Academy — Secondary lavender #eadaea / medium #d39dd8 */
+  --color-secondary-50: #f9f5fa;
+  --color-secondary-100: #f3ebf4;
+  --color-secondary-200: #eadaea;
+  --color-secondary-300: #d39dd8;
+  --color-secondary-400: #c080c6;
+  --color-secondary-500: #a85dae;
+  --color-secondary-600: #8a4090;
+  --color-secondary-700: #6e3373;
+  --color-secondary-800: #532758;
+  --color-secondary-900: #3b1c3f;
+  --color-secondary-950: #230f25;
+}
